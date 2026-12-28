@@ -1,91 +1,28 @@
-# Ece — Senior Software Engineer
+# Ece Caliskan
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-0A66C2?logo=linkedin&logoColor=white)]()
-[![Python](https://img.shields.io/badge/Python-Professional-3776AB?logo=python&logoColor=white)]()
-[![Angular](https://img.shields.io/badge/Angular-Senior-DD0031?logo=angular&logoColor=white)]()
-[![TypeScript](https://img.shields.io/badge/TypeScript-Advanced-3178C6?logo=typescript&logoColor=white)]()
-[![React](https://img.shields.io/badge/React-Experienced-61DAFB?logo=react&logoColor=black)]()
-[![Docker](https://img.shields.io/badge/Docker-Experienced-2496ED?logo=docker&logoColor=white)]()
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Expert-316192?logo=postgresql&logoColor=white)]()
-[![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)]()
-[![AWS](https://img.shields.io/badge/AWS-Cloud-232F3E?logo=amazonaws&logoColor=white)]()
+Full-stack engineer in London. I work mostly in React, TypeScript, Python, FastAPI and PostgreSQL.
 
-Senior Software Engineer with **4+ years of industry experience**, specialising in **full-stack development, cloud-based systems, and scalable frontend architectures**.  
+I spent three and a half years at AVL, where I was the only frontend developer on a simulation platform used by about 200 engineers at automotive companies, and was promoted to Senior. Over time I moved into the backend as well and shipped features end to end. In 2026 I finished an MSc in Software Engineering with Cloud Computing (Distinction) at City St George's, University of London.
 
-My background spans **Python, Angular, React, PostgreSQL, Docker, cloud technologies, and real-time systems**, with professional engineering experience at **AVL** and previous development roles in web & mobile applications.
+## Projects
 
-I hold a **BSc in Software Engineering (First Class Honours)** and I am currently completing an **MSc in Software Engineering (Cloud Computing)** at City St George’s, University of London.
+**[Cloud-Native Document Management System](https://github.com/eceCaliskan/cloud-native-document-management-system)**
+A web app for storing and managing engineering documents. Angular frontend, FastAPI backend, Google Cloud Storage, and role-based access with Firebase Authentication. It picks a storage region by cost or by carbon emissions. Runs in Docker, with a GitHub Actions pipeline.
 
----
+**[Modular MLOps Pipeline](https://github.com/eceCaliskan/modular_mlops)**
+My MSc dissertation. An event-driven pipeline on AWS (Lambda, S3, EC2), provisioned with Terraform. It retrains a model when new data arrives, deploys the new version only if it beats the current one, and can roll back. Monitoring uses Grafana, Loki and Promtail.
 
-## 🚀 Core Expertise
+**[Ontology Alignment System](https://github.com/eceCaliskan/ontology-alignment-system)**
+Finds matching concepts between two ontologies, written in Python with SPARQL. I cut the runtime on large ontologies from over 2 hours to under 1 hour.
 
-### **Frontend Engineering**
-- Angular (Material, RxJS, NgRx)
-- React & TypeScript
-- Svelte & Vue (project exposure)
-- Responsive UI, UX & HCI principles
-- Sass, Tailwind, Bootstrap
-- High-performance, enterprise-grade component architectures
+## Tools I use
 
-### **Backend Engineering**
-- Python (FastAPI, OOP, microservices)
-- Docker & container workflows  
-- PostgreSQL, PostGIS  
-- Cloud Firestore & Firebase  
-- PHP (Laravel, Twig)  
-- REST API design, scalable backend structures  
+- **Frontend:** React, TypeScript, JavaScript, Angular, HTML, CSS, Sass
+- **Backend:** Python, FastAPI, REST APIs, SQL
+- **Databases:** PostgreSQL, PostGIS, MySQL
+- **Cloud and DevOps:** AWS, GCP, Terraform, Docker, Linux, GitHub Actions, GitLab CI/CD
 
----
+## Contact
 
-## ☁️ Cloud & Systems
-
-- AWS (IAM, S3, EC2 fundamentals)
-- Cloud security best practices  
-- Cloud-based mobile app development (Flutter + Firebase)
-- Dockerised services & container deployment pipelines  
-
----
-
-## 🧠 Additional Technical Skills
-- Unity • Virtual Reality & 3D environments  
-- MATLAB  
-- Tkinter (Python GUI)  
-- Version Control (Git, GitHub)  
-- Research & academic writing  
-- Unit testing methodologies  
-
----
-
-## 🎓 Education
-**MSc Software Engineering (Cloud Computing)**  
-*City St George’s, University of London — in progress*
-
-**BSc Software Engineering — First Class Honours**  
-*University of Salford*  
-- Dissertation: **Cloud-Based Multiplatform Mindfulness Application (Flutter + Firebase)**
-
----
-
-## 🧩 What I Enjoy Building
-- Interactive, intuitive user interfaces  
-- Cloud-ready backend services  
-- High-performance dashboards & data-driven tools  
-- Clean, extensible architectures that scale  
-- Systems with real-time or simulation components  
-
----
-
-## 💡 Work Philosophy
-I thrive in environments where I can:  
-- solve complex engineering problems  
-- collaborate on large-scale solutions  
-- improve systems through thoughtful design  
-- keep learning new technologies  
-- contribute to impactful, user-centered products  
-
----
-
-## 📬 Contact
-Feel free to connect or collaborate on interesting projects.
-
+- LinkedIn: [linkedin.com/in/ececaliskan22](https://www.linkedin.com/in/ececaliskan22/)
+- Email: ece98caliskan@gmail.com
